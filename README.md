@@ -7,8 +7,8 @@ Este site é um **espaço de apoio online** à obra **_Justiça Neurocompatível
 
 Destina-se a **juízes, promotores, defensores, advogados, psicólogos forenses, pesquisadores e estudantes** que buscam um sistema penal mais **humano, eficaz e alinhado às evidências científicas contemporâneas**.
 
-🔗 **Acesse a página online**: [https://seu-usuario.github.io/justica-neurocompativel](https://seu-usuario.github.io/justica-neurocompativel)  
-*(Substitua `seu-usuario` pelo seu nome de usuário no GitHub após a publicação)*
+🔗 **Acesse a página online**: [https://erigutembergmeneses-jpg.github.io/justi-aneurocompativel/)  
+
 
 ---
 
